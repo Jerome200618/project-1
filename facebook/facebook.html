@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" href="./facebook.css"/>
+        <title>facebook</title>
+    </head>
+    <body>
+        <h1> facebook</h1>
+        <div class="container">
+            <form onsubmit="alert('Log In Successfully!'); this.reset(); return false">
+            <h2> Log in to Facebook</h2>
+            <div class="first">
+                <input type="text" placeholder="Email address or phone number" class="second" required/>
+                <input type="password" placeholder="Password" required class="second" required/>
+                <button id="btn" class="second">Log In</button>
+            </div>
+            <p><a href="#" onclick="alert('Normally this will retrieve your account')">Forgotten account?</a></p>
+            <p id="line">————————————  or  ————————————</p>
+            </form>
+               <a href="fb.html" onclick="alert('Create a new account')">   
+                    <button type="submit" id="green">Create New Account</button> 
+                </a>         
+            </div>          
+        </div>
+    </body>
+</html>

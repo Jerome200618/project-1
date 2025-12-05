@@ -1,0 +1,157 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header {
+    margin-top: 20px;
+    text-align: center;
+    font-family: sans-serif;
+    
+}
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F2F9FF;
+}
+#sub {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.container {
+    border: 1px solid #C9CDCF;
+    width: 480px;
+    height: 490px;
+    gap: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 10px #C9CDCF;
+}
+.first {
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.xyz {
+    width: 222px;
+    height: 40px;
+    border: 1px solid #C9CDCF;
+    border-radius: 7px;
+    padding-left: 10px;
+}
+#xx {
+    margin-right: 15px;
+}
+.second {
+    
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+   
+}
+.abc {
+    width: 96%;
+    height: 40px;
+    border: 1px solid #C9CDCF;
+    border-radius: 7px;
+    padding-left: 10px;
+}
+.third {
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+h5 {
+    font-size: 13px;
+    padding-left: 15px;
+    font-weight: normal;
+    font-family: sans-serif;
+    margin-bottom: 10px;
+    color: #494444;
+}
+.option {
+    width: 140px;
+    height: 40px;
+    margin-left: 7px;
+    margin-right: 7px;
+    border: 1px solid #C9CDCF;
+    border-radius: 7px;
+    padding-left: 3px;
+}
+
+.fourth {
+    width: 95%;
+    height: 40px;
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    margin-left: 10px;
+    font-family: sans-serif;
+    font-size: 12.5px;
+   
+}
+.gender-box{
+    flex: 1;
+    border: 1px solid #C9CDCF;
+    padding: 8px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 7px;
+}
+#custom-shit {
+    margin-left: 5px;
+}
+#zz {
+    margin-top: 10px;
+}
+#sentence {
+    margin-top: 10px;
+}
+.click {
+    text-decoration: none;
+}
+.btn {
+   height: 40px;
+   width: 180px;
+   margin-left: 145px;
+   margin-top: 10px;
+   border-radius: 7px;
+   background-color: #059212;
+   color: white;
+   font-weight: bold;
+   font-size: 18px;
+   border: none;
+}
+.btn:active {
+    transform: scale(0.995);
+    background-color: #0b7816;
+
+}
+#close {
+    text-decoration: none;
+    color: #1877f2;
+    
+    font-family: sans-serif;
+}
+#close:hover {
+    color: #0118D8;  
+}
+#open {
+    margin-top: 10px;
+    margin-left: 148.5px;
+    font-size: 15px;
+}
+
+
+
+
+
+

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1,0"/>
+        <link rel="stylesheet" href="fb.css"/>
+        <title>Create Account</title>
+    </head>
+    <body>
+        <div class="header">
+            <h1> Create a new account</h1>
+            <p id="sub">It's quick and easy.</p>
+        </div>
+        <div class="container">
+            <form onsubmit="alert('Account Created!'); this.reset(); return false">
+            <div class="first">
+              <input type="text" placeholder="First name" class="xyz" id="xx" required/>
+              <input type="text" placeholder="Last name" class="xyz" required/> 
+            </div>
+            <div class="second">
+                <input type="number" placeholder="Mobile number or email" class="abc" required/>
+                <input type="password" placeholder="New Password" class="abc" required/>
+            </div>
+            <h5>Birthday</h5>
+            <div class="third">
+                
+                <label for="month"></label>
+                <select class="option" name="month">
+                    <option value="">January</option>
+                    <option>February</option>
+                    <option>March</option>
+                    <option>April</option>
+                    <option>May</option>
+                    <option>June</option>
+                    <option>July</option>
+                    <option>August</option>
+                    <option>September</option>
+                    <option>October</option>
+                    <option>November</option>
+                    <option>December</option>
+                </select>
+
+                <select class="option" name="day">
+                    <option value="">1</option>
+                    <option value="">2</option>
+                    <option value="">3</option>
+                    <option value="">4</option>
+                    <option value="">5</option>
+                    <option value="">6</option>
+                    <option value="">7</option>
+                    <option value="">8</option>
+                    <option value="">9</option>
+                    <option value="">10</option>
+                    <option value="">11</option>
+                    <option value="">12</option>
+                    <option value="">13</option>
+                    <option value="">14</option>
+                    <option value="">15</option>
+                    <option value="">16</option>
+                    <option value="">17</option>
+                    <option value="">18</option>
+                    <option value="">19</option>
+                    <option value="">20</option>
+                    <option value="">21</option>
+                    <option value="">22</option>
+                    <option value="">23</option>
+                    <option value="">24</option>
+                    <option value="">25</option>
+                    <option value="">26</option>
+                    <option value="">27</option>
+                    <option value="">28</option>
+                    <option value="">29</option>
+                    <option value="">30</option>
+                    <option value="">31</option>
+                </select>
+
+                <select class="option" name="year">
+                    <option value="">2000</option>
+                    <option>2001</option>
+                    <option>2002</option>
+                    <option>2003</option>
+                    <option>2004</option>
+                    <option>2005</option>
+                    <option>2006</option>
+                    <option>2007</option>
+                    <option>2008</option>
+                    <option>2009</option>
+                    <option>2010</option>
+                    <option>2011</option>
+                    <option>2012</option>
+                    <option>2013</option>
+                    <option>2014</option>
+                    <option>2015</option>
+                </select>
+            </div>
+
+            <h5 id="zz">Gender</h5>
+            <div class="fourth">
+                <label for="female" class="gender-box">
+                    Female
+                    <input type="radio" name="gender" id="female" value="Female">
+                </label>
+                <label for="male" class="gender-box">
+                    Male
+                    <input type="radio" name="gender" id="male" value="Male">
+                </label>
+                <label class="gender-box">
+                    Custom
+                    <input type="radio" name="gender" value="Custom" id="custom-shit">
+                </label>
+            </div>
+            <h5 id="sentence"> People who use our service may have uploaded your contact information to
+                Facebook <a href="#" class="click">Learn more.</a>
+            </h5>
+
+            <h5>By clicking Sign Up, you agree to our <a href="#" class="click">Terms, <a href="#" class="click">Privacy Policy </a></a> and
+            <a href="#" class="click"> Cookies Policy.</a> You may receive SMS Notifications from us and can opt out any time.</h5>
+
+            <button type="submit" class="btn"> Sign Up</button>
+            <p id="open"> <a href="./facebook.html" onclick="alert('Log into your account')" id="close">Already have an account?</a></p>
+                
+            </div>
+            
+        </div>
+            </form>
+            
+    </body>
+</html>
+
+
+
